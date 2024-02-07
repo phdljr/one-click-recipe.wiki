@@ -10,3 +10,5 @@
 
 + [Recipe 엔티티 생성 시, 연관된 엔티티도 같이 생성하는 방식 채택](https://github.com/phdljr/one-click-recipe/wiki/Recipe-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%83%9D%EC%84%B1-%EC%8B%9C,-%EC%97%B0%EA%B4%80%EB%90%9C-%EC%97%94%ED%8B%B0%ED%8B%B0%EB%8F%84-%EA%B0%99%EC%9D%B4-%EC%83%9D%EC%84%B1%ED%95%98%EB%8A%94-%EB%B0%A9%EC%8B%9D-%EC%B1%84%ED%83%9D)
 
++ [SSH를 통한 CD 구축할 시, 가끔씩 실패하는 경우 발생](https://github.com/phdljr/one-click-recipe/wiki/SSH%EB%A5%BC-%ED%86%B5%ED%95%9C-CD-%EA%B5%AC%EC%B6%95%ED%95%A0-%EC%8B%9C,-%EA%B0%80%EB%81%94%EC%94%A9-%EC%8B%A4%ED%8C%A8%ED%95%98%EB%8A%94-%EA%B2%BD%EC%9A%B0-%EB%B0%9C%EC%83%9D)
+
