@@ -14,3 +14,4 @@
 
 + [SpringBoot 3.2.1 에서의 @PathVariable 파라미터 인식 오류](https://github.com/phdljr/one-click-recipe/wiki/SpringBoot-3.2.1-%EC%97%90%EC%84%9C%EC%9D%98-@PathVariable-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0-%EC%9D%B8%EC%8B%9D-%EC%98%A4%EB%A5%98)
 
++ [좋아요 조회 기능을 레시피 조회 API에 병합](https://github.com/phdljr/one-click-recipe/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EB%A0%88%EC%8B%9C%ED%94%BC-%EC%A1%B0%ED%9A%8C-API%EC%97%90-%EB%B3%91%ED%95%A9)
