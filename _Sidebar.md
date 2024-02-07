@@ -1,3 +1,5 @@
+# 딸깍! 레시피
+
 **기술적 의사 결정**
 
 - Cursor based Pagination 도입
