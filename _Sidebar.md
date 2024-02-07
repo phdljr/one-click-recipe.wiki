@@ -12,3 +12,5 @@
 
 + [SSH를 통한 CD 구축할 시, 가끔씩 실패하는 경우 발생](https://github.com/phdljr/one-click-recipe/wiki/SSH%EB%A5%BC-%ED%86%B5%ED%95%9C-CD-%EA%B5%AC%EC%B6%95%ED%95%A0-%EC%8B%9C,-%EA%B0%80%EB%81%94%EC%94%A9-%EC%8B%A4%ED%8C%A8%ED%95%98%EB%8A%94-%EA%B2%BD%EC%9A%B0-%EB%B0%9C%EC%83%9D)
 
++ [SpringBoot 3.2.1 에서의 @PathVariable 파라미터 인식 오류](https://github.com/phdljr/one-click-recipe/wiki/SpringBoot-3.2.1-%EC%97%90%EC%84%9C%EC%9D%98-@PathVariable-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0-%EC%9D%B8%EC%8B%9D-%EC%98%A4%EB%A5%98)
+
